@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { SkincareBoard } from "./features/skincare-board/skincare-board";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, SkincareBoard],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
